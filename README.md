@@ -79,3 +79,7 @@ python deploy_to_tv.py packages/com.retrohub.nostalgia_6.0.0_all.ipk com.retrohu
 * המאגר נסרק באופן מלא באמצעות כלי סריקת קוד מעמיקים.
 * אין כתובות IP אישיות, אין מפתחות SSH, ואין מידע אישי.
 * כל המשחקים נבדקו ואומתו לפעולה חלקה ב-60FPS עם תמיכה מלאה בכל דגמי השלטים של LG.
+
+## תנאי שימוש ופרטיות | Terms and Privacy
+
+[תנאי שימוש | Terms of Use](TERMS.md) · [מדיניות פרטיות | Privacy Policy](PRIVACY.md)
